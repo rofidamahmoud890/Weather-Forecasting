@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <nav class="navbar md:navbar-expand bg-black" data-bs-theme="dark" >
+  <div class="container">
+    <i class="fa-mosaic fa-solid fa-cloud fa-rotate-by fs-4xl" style="color: rgb(59, 112, 255); --fa-rotate-angle: 340deg;"></i>
+    <a class="navbar-brand fw-bold fs-3xl" href="#">Weather</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+      <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div> 
+      
+      <div class="drawer-body mb-2 md:mb-0">
+        <ul class="nav navbar-nav ms-auto">
+
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#news">News</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#photos">Photos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </dialog> 
+  </div>
+</nav>
+
+
+<section id="body" class="body">
+  <div class="body-content">
+    
+    <div id="searchcontainer" class="d-flex flex-column align-items-center  ">
+      
+           <input  id="searchInput" type="search" class="form-control w-50" placeholder="find your location....">
+           <button id="searchBtn" type="button" class="btn-solid theme-primary">Search</button>
+      
+    </div>
+  </div>
+
+ 
+  <div class="container">
+
+  <div id="weatherbox" class="w-75 mx-auto">
+<!-- today card -->
+    <div id="today" class="card bg-black  mb-3">
+
+      <div class="card-header d-flex justify-content-between">
+        <span>Thursday</span>
+        <span>3 December</span>
+      </div>
+
+      <div class="card-body">
+        <h5>Egypt Lake-Leto</h5>
+
+        <div class="d-flex justify-content-between align-items-center">
+          <span class="fw-bold ">20.9°C</span>
+          <i class="bi bi-cloud-moon fs-4xl fw-medium"></i>
+        </div>
+
+        <p class="fg-primary mt-3 fw-medium">Partly Cloudy</p>
+
+        <div class="d-flex gap-3 fs-xs">
+          <span><i class="bi bi-droplet"></i> 32%</span>
+          <span><i class="bi bi-wind"></i> 12.2km/h</span>
+          <span><i class="bi bi-compass"></i> ENE</span>
+          
+        </div>
+      </div>
+
+    </div>
+<!-- 3 cards -->
+    <div id="days" class="row g-3">
+
+      <div class="col">
+        <div class="card bg-black  text-center h-100">
+          <div class="card-header">Friday</div>
+          <div class="card-body">
+            <i class="bi bi-cloud fs-4xl fw-medium "></i>
+            <h4 class="mt-2">28.2°C</h4>
+            <p class="fg-secondary">22.1°</p>
+            <p class="fg-primary fw-medium">Overcast</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card bg-black  text-center h-100">
+          <div class="card-header">Saturday</div>
+          <div class="card-body">
+            <i class="bi bi-cloud-sun fs-4xl fw-medium"></i>
+            <h4 class="mt-2">27.3°C</h4>
+            <p class="fg-secondary">21.2°</p>
+            <p class="fg-primary fw-medium">Patchy rain</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card bg-black  text-center h-100">
+          <div class="card-header">Sunday</div>
+          <div class="card-body">
+            <i class="bi bi-sun fs-4xl fw-medium"></i>
+            <h4 class="mt-2">26.0°C</h4>
+            <p class="fg-secondary">20.5°</p>
+            <p class="fg-primary fw-medium">Sunny</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+</section>
+    
+
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script type="text/javascript" src="js/main.js"></script>
+</body>
+</html>
+
